@@ -1,0 +1,16 @@
+{
+  "name": "express-temperatura-web",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Aplicación web con Express para consultar y mostrar temperaturas. Incluye servidor Node.js y frontend básico para visualizar datos de temperatura en tiempo real.",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
